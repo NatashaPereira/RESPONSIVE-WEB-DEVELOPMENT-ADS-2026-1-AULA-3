@@ -1,0 +1,41 @@
+body {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.pagination {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding: 0;
+}
+
+.pagination li {
+    padding: 10px 15px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #eee;
+}
+
+/* Hover */
+.pagination li:hover {
+    background-color: #cfcfcf;
+}
+
+/* Botões << >> */
+.pagination .btn {
+    font-weight: bold;
+}
+
+/* Página ativa */
+.pagination .active {
+    background-color: #1d288880;
+    color: white;
+    border-color: #1d288880;
+}

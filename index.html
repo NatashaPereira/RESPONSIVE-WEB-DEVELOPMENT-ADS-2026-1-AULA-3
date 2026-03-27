@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paginação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="pagination">
+    <li class="btn">&lt;&lt;</li>
+    <li class="page">1</li>
+    <li class="page">2</li>
+    <li class="page">3</li>
+    <li class="page">4</li>
+    <li class="page">5</li>
+    <li class="btn">&gt;&gt;</li>
+</ul>
+
+<script>
+// utilização de javascript para adicionar um comportamento inteligente nos seletores
+    const pages = document.querySelectorAll('.page');
+
+    pages.forEach(page => {
+        page.addEventListener('click', () => {
+            const current = document.querySelector('.page.active');
+
+            // se clicar no mesmo, desmarca
+            if (page.classList.contains('active')) {
+                page.classList.remove('active');
+                return;
+            }
+
+            // remove o atual (se existir)
+            if (current) {
+                current.classList.remove('active');
+            }
+
+            // marca o novo
+            page.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
